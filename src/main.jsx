@@ -63,20 +63,21 @@ const projects = [
   },
   {
     id: "03",
-    name: "Taskflow",
-    category: "Productivity platform",
-    type: "React",
-    tags: ["React", "【entity-Express¦canonical_name=Express】", "JWT"],
+    name: "Online Pharmacy",
+    category: "Pharmacy Management System",
+    type: "ASP.NET",
+    tags: ["ASP.NET Core", "C#", "SQL Server"],
     color: "orange",
     description:
-      "A workspace for organizing projects and moving work from idea to delivery.",
+      "A pharmacy management system built with ASP.NET Core MVC and SQL Server, with an admin panel for managing medicines and categories with complete CRUD functionality.",
     features: [
-      "Kanban project boards",
-      "Team workspace design",
-      "Priority and progress tracking",
+      "Admin panel with user authentication",
+      "Medicine and category management with image upload",
+      "Entity Framework Core with SQL Server database",
     ],
     live: "#",
-    github: "#",
+    github: "https://github.com/Ahsan1587/OnlinePharmacy",
+    image: "/onlinepharmacy.png",
   },
 ];
 
@@ -509,7 +510,7 @@ function App() {
           </div>
 
           <div className="filters">
-            {["All projects", "Full stack", "React"].map((f) => (
+            {["All projects", "Full stack", "ASP.NET"].map((f) => (
               <button
                 className={filter === f ? "active" : ""}
                 key={f}
